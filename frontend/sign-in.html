@@ -2,7 +2,7 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,follow">
-<meta name="description" content="Secure email sign-in for a future Bacterial Therapeutics Intelligence research account. Public research remains free.">
+<meta name="description" content="Secure email sign-in for Bacterial Therapeutics Intelligence research accounts. Public research remains free.">
 <title>Sign in | Bacterial Therapeutics Intelligence</title>
 <link rel="stylesheet" href="business.css"><link rel="stylesheet" href="auth.css">
 <script src="auth-config.js" defer></script><script src="auth.js" defer></script>
@@ -25,15 +25,15 @@
 <section class="auth-pane" aria-labelledby="signInHeading">
 <div class="eyebrow">SECURE ACCOUNT ACCESS</div>
 <h2 id="signInHeading">Sign in or create an account</h2>
-<p class="explain">Enter your email address to receive a one-time sign-in link. New users can create an account through the same flow once account registration is enabled.</p>
-<div id="authUnavailable" class="auth-closed" role="status">Account sign-in is being prepared. You can continue exploring all public research without signing in.</div>
+<p class="explain">Enter your email address to request a secure one-time sign-in link. The same process can create a new account when registration is enabled. Open the link on the same device and browser where you requested it.</p>
+<div id="authUnavailable" class="auth-closed" role="status">Account sign-in is not connected yet. Public research remains available without an account.</div>
 <form id="signInForm" novalidate>
 <label for="signInEmail">Email address</label>
 <input id="signInEmail" type="email" name="email" autocomplete="email" inputmode="email" spellcheck="false" maxlength="254" required placeholder="you@example.com" disabled>
 <button class="auth-submit" id="signInButton" type="submit" disabled>Email me a sign-in link</button>
 </form>
 <p id="signInStatus" role="status" aria-live="polite" class="auth-feedback"></p>
-<p class="auth-note">No password required. We will never ask you to enter your email password on this website. Authentication emails will be sent by the configured identity provider, not through the consulting contact form.</p>
+<p class="auth-note">No password required. Each email link is single-use and time-limited. We will never ask you to enter your email password on this website. Authentication emails will be sent by the configured identity provider, not through the consulting contact form.</p>
 <hr class="auth-divider">
 <div class="auth-link-row"><a href="index.html">← Continue as a guest</a><a href="research-pro.html">What is Research Pro?</a></div>
 <p class="auth-note">By requesting account access, you acknowledge our <a href="privacy.html">Privacy Notice</a> and <a href="disclaimer.html">Research Disclaimer</a>. Signing in does not activate a Research Pro subscription.</p>
