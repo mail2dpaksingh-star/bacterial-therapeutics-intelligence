@@ -38,3 +38,11 @@
 .auth-actions button{margin:0}
 @media(max-width:800px){.auth-shell{grid-template-columns:1fr;gap:16px}.auth-story{min-height:0;padding:28px}.auth-perks{margin:22px 0}.auth-pane{padding:26px}}
 @media(max-width:500px){.auth-page{padding:22px 0 48px}.auth-story h1{font-size:1.8rem}.auth-pane h2{font-size:1.5rem}}
+
+/* Accessible account typography, consistent with public research UI. */
+.auth-page{font-size:16px;line-height:1.6}
+.auth-pane :is(.explain,.auth-note,.auth-feedback,.auth-closed,.auth-link-row,.auth-account-detail,.auth-actions .button,.eyebrow),
+.auth-story :is(.eyebrow,.auth-free,.auth-perks li){font-size:15px;line-height:1.6}
+.auth-pane label{font-size:16px}
+.auth-pane :is(input,button){font-size:16px;min-height:46px}
+.auth-pane :is(a,button,input):focus-visible{outline:3px solid #087f88;outline-offset:3px}
