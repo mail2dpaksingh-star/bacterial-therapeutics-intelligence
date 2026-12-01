@@ -83,18 +83,18 @@
       ]
     },
     {
-      "key": "TLR7",
+      "key": "TLR7/8",
       "group": "Toll-like receptors",
-      "ligand": "Single-stranded RNA (ssRNA) and certain synthetic small-molecule agonists",
-      "natural": "TLR7 is an endosomal RNA sensor; some bacterial RNAs may activate related RNA sensing systems under specific delivery conditions.",
-      "engineered": "Bacterial production or delivery of RNA-derived immune cues is an experimental delivery concept. It is not equivalent to approved TLR7 small-molecule agonist therapy.",
-      "engineer_level": "Conceptual / platform-dependent",
-      "synthetic": "Imiquimod and investigational vesatolimod (GS-9620).",
-      "signal": "MyD88–IRF7 and NF-κB; can induce type I interferons, including IFN-α.",
+      "ligand": "Endosomal single-stranded RNA (including U- or GU-rich RNA) and receptor-selective or dual synthetic agonists.",
+      "natural": "TLR7 and TLR8 are distinct endosomal RNA-sensing receptors. Depending on RNA sequence, processing, cell type and delivery, microbial RNA can stimulate these pathways; activity at one receptor does not establish activity at the other.",
+      "engineered": "Delivery of bacterial RNA or engineered bacterial platforms to endosomal TLR7/8 is a platform- and cell-context-dependent research strategy; bacterial delivery does not by itself establish receptor engagement or clinical efficacy.",
+      "engineer_level": "Experimental / platform-dependent; receptor-specific validation required",
+      "synthetic": "Imiquimod and vesatolimod (GS-9620) are TLR7-directed comparators; resiquimod (R848) activates TLR7/8, while CL075 is more TLR8-directed.",
+      "signal": "Both receptors use MyD88 and downstream NF-κB/MAPK and IRF signaling. TLR7 activation in plasmacytoid dendritic cells is associated with type I interferons; TLR8 activity in human myeloid cells commonly drives inflammatory cytokines. Responses depend on species and cell type.",
       "companies": [
         "gilead_tlr7"
       ],
-      "safety": "Flu-like inflammatory effects and adverse events depend on dose, route and co-therapies.",
+      "safety": "Inflammatory cytokine release, flu-like effects and tolerability depend on receptor selectivity, species, dose, route and combination therapy. TLR7 and TLR8 should be evaluated separately as well as together.",
       "sources": [
         {
           "label": "NIH vesatolimod safety overview",
@@ -103,6 +103,14 @@
         {
           "label": "TLR7 nucleic-acid specificity",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8283745/"
+        },
+        {
+          "label": "RNA-sensing TLR7/8 receptor selectivity review",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7165898/"
+        },
+        {
+          "label": "TLR7/8 innate immune signaling review",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7367493/"
         }
       ]
     },
