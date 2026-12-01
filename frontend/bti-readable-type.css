@@ -27,3 +27,35 @@ body .top :is(p,small){line-height:1.6}
  body .immune-explorer-hint{font-size:15px}
  body .immune-path-button{padding:11px 9px}
 }
+
+
+/* Larger-text accessibility pass — December 2026.
+   This intentionally supersedes compact component-specific type sizes. */
+html{font-size:18px}
+body{font-size:18px;line-height:1.65}
+body :is(p,li,dd,dt){font-size:17px;line-height:1.65}
+body :is(h2){font-size:clamp(24px,2.2vw,30px)}
+body :is(h3){font-size:clamp(20px,1.7vw,25px)}
+body :is(h4){font-size:19px}
+body :is(button,input,select,textarea,summary){font-size:17px;line-height:1.5}
+body :is(.sidebutton,.workspace-picker label,.workspace-picker .helper,.label,.hint,.small,.foot,.callout,.warning,.kv,.mini,.agent-msg,.agent-citation,.agent-who,.stat span,.company p,.company .name span,.pill,.brand,.home-eyebrow){font-size:16px;line-height:1.6}
+body :is(.sidebar,.panel,.company,.workspace-picker,.stat) :is(p,li,label,summary){font-size:17px;line-height:1.65}
+body :is(.sidebar,.panel,.company,.workspace-picker) :is(button,select,input,textarea){font-size:17px}
+body :is(table,table th,table td){font-size:16px;line-height:1.6}
+body :is(.moa-card p,.moa-status,.moa-note,.moa-legend,.moa-kpi,.evidence-card p){font-size:16px}
+body :is(.immune-explorer-hint,.immune-explorer-action,.immune-intro,.immune-tools label,.immune-tools .immune-count,.immune-path-button small,.immune-category,.immune-fact strong,.immune-fact p,.immune-company>strong,.immune-sources>strong,.immune-company-button,.immune-sources a,.immune-method){font-size:16px}
+body :is(.immune-tools input,.immune-tools select,.immune-path-button){font-size:17px}
+body :is(.moa-node){font-size:15px;line-height:1.5;min-width:0}
+body :is(.bti-hero,.top) :is(p,li){color:#e5f3f8}
+body :is(.sidebar,.panel,.company,.workspace-picker) :is(.hint,.small,.helper,.muted){color:#405b71}
+body :is(.bti-hero-nav a,.nav a,.sidebutton,.workspace-picker select){font-size:17px}
+body :is(.workspace-picker,.panel,.sidebar,.card,.company){overflow-wrap:break-word}
+@media(max-width:740px){
+ html{font-size:17px}
+ body{font-size:17px}
+ body :is(p,li,dd,dt){font-size:17px}
+ body :is(button,input,select,textarea,summary){font-size:17px}
+ body :is(.sidebar,.panel,.workspace-picker,.immune-explorer) :is(p,li,small,label,.hint,.helper){font-size:16px}
+ body .immune-layout{grid-template-columns:minmax(0,1fr)}
+ body .immune-path-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
