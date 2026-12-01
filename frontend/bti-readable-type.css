@@ -90,3 +90,9 @@ body .bti-public-nav a:focus-visible{outline:3px solid #087b86;outline-offset:3p
  body .bti-feature-copy p,body .bti-hero p{font-size:18px}
  body .bti-feature-points span,body .bti-feature-copy>.bti-species-link{font-size:17px}
 }
+
+/* Diagram previews must occupy the card width, not a small split-column thumbnail. */
+body .bti-insight-card summary{grid-template-columns:minmax(0,1fr);gap:14px;min-height:0}
+body .bti-insight-card summary>img{max-height:none;width:100%;height:auto;aspect-ratio:1200/632}
+body .bti-insight-text{padding:5px 8px 8px}
+body .bti-insight-full-link,body .bti-insight-action{font-size:17px;line-height:1.5}
