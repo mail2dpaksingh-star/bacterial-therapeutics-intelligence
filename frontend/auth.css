@@ -46,3 +46,10 @@
 .auth-pane label{font-size:16px}
 .auth-pane :is(input,button){font-size:16px;min-height:46px}
 .auth-pane :is(a,button,input):focus-visible{outline:3px solid #087f88;outline-offset:3px}
+
+
+/* Readable account and sign-in copy. */
+.auth-story p,.auth-story .auth-perks li,.auth-pane .explain{font-size:17px;line-height:1.65}
+.auth-pane :is(.auth-note,.auth-feedback,.auth-closed,.auth-link-row,.auth-account-detail,.auth-actions .button,.eyebrow),
+.auth-story :is(.eyebrow,.auth-free){font-size:16px;line-height:1.6}
+.auth-pane label,.auth-pane :is(input,button){font-size:17px}
