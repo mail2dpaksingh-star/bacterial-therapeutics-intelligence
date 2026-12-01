@@ -59,3 +59,34 @@ body :is(.workspace-picker,.panel,.sidebar,.card,.company){overflow-wrap:break-w
  body .immune-layout{grid-template-columns:minmax(0,1fr)}
  body .immune-path-list{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
+
+/* Large, readable site-wide overrides including custom homepage components.
+   The previous typography pass did not target these specialized components. */
+body .bti-public-nav{gap:12px 20px;justify-content:flex-end}
+body .bti-public-nav a{font-size:18px;line-height:1.5;white-space:normal}
+body .home-top{align-items:flex-start;flex-wrap:wrap;gap:16px}
+body .home-top .brand{font-size:17px;line-height:1.5;letter-spacing:.035em}
+body .home-top .brand-edition{font-size:15px;letter-spacing:.05em}
+body .bti-hero-kicker,body .bti-kicker,body .bti-arch-kicker{font-size:16px;line-height:1.5;letter-spacing:.04em}
+body .bti-hero p,body .bti-feature-copy p,body .bti-architecture-intro p{font-size:19px;line-height:1.7}
+body .bti-feature-points span,body .bti-feature-copy>.bti-species-link,body .bti-primary-cta{font-size:18px;line-height:1.55}
+body .bti-feature-art figcaption{font-size:16px;line-height:1.6}
+body .bti-insight-text :is(strong,small,.bti-insight-action){font-size:18px;line-height:1.6}
+body .bti-insight-text strong{font-size:22px}
+body .bti-architecture{grid-template-columns:minmax(0,1fr);gap:24px}
+body .bti-insight-card{min-width:0}
+body .bti-insight-card summary>img{width:100%;height:auto;max-height:none;object-fit:contain}
+body .bti-insight-expanded img{display:block;width:100%;height:auto;max-height:none}
+body .bti-featured{grid-template-columns:minmax(0,1fr);gap:22px}
+body .bti-feature-art{width:100%;max-width:none}
+body .bti-feature-art img{width:100%}
+body .bti-feature-copy h2,body .bti-architecture-intro h2{font-size:clamp(30px,3vw,43px)}
+body :is(.bti-featured,.bti-architecture,.bti-insight-card,.bti-host-graphic){min-width:0}
+body .bti-public-nav a:focus-visible{outline:3px solid #087b86;outline-offset:3px}
+@media(max-width:740px){
+ body .bti-public-nav{justify-content:flex-start;gap:10px 15px}
+ body .bti-public-nav a{font-size:17px}
+ body .home-top .brand{font-size:16px}
+ body .bti-feature-copy p,body .bti-hero p{font-size:18px}
+ body .bti-feature-points span,body .bti-feature-copy>.bti-species-link{font-size:17px}
+}
