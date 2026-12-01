@@ -42,6 +42,20 @@ function loadSdk(){
   document.head.append(script);
  });
 }
+function authLinkError(){
+ // Supabase redirects may include an error when an email link is expired,
+ // already used, or not allowed by the project's redirect configuration.
+ const query=new URLSearchParams(window.location.search);
+ const fragment=new URLSearchParams(window.location.hash.replace(/^#/,''));
+ const code=query.get('error_code')||fragment.get('error_code')||'';
+ const error=query.get('error')||fragment.get('error')||'';
+ if(!code&&!error)return '';
+ if(/expired|invalid|otp/i.test(code+' '+error))
+  return 'This sign-in link has expired or already been used. Return to Sign in and request a new link.';
+ if(/access_denied|redirect/i.test(code+' '+error))
+  return 'The sign-in link was not accepted. Please request a new link, or contact the website administrator if this continues.';
+ return 'We could not complete sign-in from that email link. Please request a new one.';
+}
 function accountView(user){
  const signedIn=!!(user&&typeof user.email==='string');
  show('accountSignedIn',signedIn);show('accountSignedOut',!signedIn);
@@ -96,7 +110,11 @@ async function main(){
   feedback('accountStatus','Verifying your secure sign-in…');
   try{
    const {data,error}=await client.auth.getUser();
-   if(error||!data?.user)accountView(null);else accountView(data.user);
+   if(error||!data?.user){
+    accountView(null);
+    const linkError=authLinkError();
+    if(linkError)feedback('accountStatus',linkError,'error');
+   }else accountView(data.user);
   }catch{accountView(null);}
   client.auth.onAuthStateChange((event,session)=>{
    if(event==='SIGNED_OUT')accountView(null);
