@@ -17,9 +17,9 @@
           "name": "Decoy20",
           "indication": "Advanced solid tumors",
           "phase": "Phase 1 (historical)",
-          "status": "Discontinued",
-          "status_reason": "No active Decoy20 clinical program",
-          "outcome": "Further enrollment was discontinued during Q2 2026; no participants remained in active clinical studies, and further Decoy20 development activity was substantially reduced. The company continued to evaluate strategic alternatives and scientific uses of the assets.",
+          "status": "Formal trial closure not confirmed",
+          "status_reason": "Do not equate company-reported changes in enrollment or development activity with official closure of clinical trial NCT05651022. Confirm current trial status using the official registry.",
+          "outcome": "Company filings discuss changes in enrollment and Decoy20 development activity. These disclosures do not, by themselves, establish that clinical trial NCT05651022 has been formally closed. The official registry status should be checked separately.",
           "latest_report": "2026-11-13",
           "source_ids": [
             "indp10q",
@@ -29,7 +29,7 @@
       ],
       "mechanism": "Nonliving bacterial preparations designed to activate broad innate and adaptive antitumor immunity (company-described).",
       "clinical": "No active clinical development program was reported in the November 2026 filing; this is not evidence that the candidate achieved clinical efficacy.",
-      "publication": "Selected publications: Michael J. Newman's peer-reviewed 2024 Frontiers in Immunology original research article and Michael J. Newman & Deepak Singh's AACR 2024 poster (Abstract #6639) and CICON 2025 poster (Abstract #203). They describe preclinical or in-vitro Decoy-platform immune mechanisms, not demonstrated clinical efficacy; the Decoy20 clinical program is separately listed as discontinued.",
+      "publication": "Selected publications: Michael J. Newman's peer-reviewed 2024 Frontiers in Immunology original research article and Michael J. Newman & Deepak Singh's AACR 2024 poster (Abstract #6639) and CICON 2025 poster (Abstract #203). They describe preclinical or in-vitro Decoy-platform immune mechanisms, not demonstrated clinical efficacy; the Decoy20 clinical trial's formal closure has not been established in this profile.",
       "patent": "Decoy platform patent family may be relevant; a search alone does not establish ownership, claim scope, validity, or freedom to operate.",
       "patent_links": [
         {
@@ -71,7 +71,7 @@
           "date": "2026-11-13",
           "title": "Indaptus Form 10-Q, period ended September 30, 2026",
           "url": "https://www.sec.gov/Archives/edgar/data/1857044/000149315226051550/form10-q.htm",
-          "note": "Company states enrollment stopped, no ongoing Decoy20 participants, and development reduced."
+          "note": "Company describes changes in enrollment and Decoy20 activity; this source should not be represented as confirmation of formal trial closure."
         },
         {
           "id": "indppr",
@@ -87,7 +87,7 @@
           "date": "2026-08-13",
           "title": "Indaptus Form 10-Q for June 2026",
           "url": "https://www.sec.gov/Archives/edgar/data/1857044/000149315226037579/form10-q.htm",
-          "note": "Documents the Q2 2026 wind-down of the Decoy20 program."
+          "note": "Discusses changes in Decoy20 program activity during Q2 2026; trial closure requires separate official confirmation."
         },
         {
           "id": "bti_safety_ind_asco",
