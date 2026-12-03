@@ -1,0 +1,9 @@
+# Keep research status data fresh after corrected source deployments.
+/therapeutic_species.json
+  Cache-Control: no-cache, max-age=0, must-revalidate
+/company_dossiers.json
+  Cache-Control: no-cache, max-age=0, must-revalidate
+/therapeutic-species.js
+  Cache-Control: no-cache, max-age=0, must-revalidate
+/company-research.js
+  Cache-Control: no-cache, max-age=0, must-revalidate
