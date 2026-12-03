@@ -180,7 +180,7 @@
       "category": "Oncology",
       "gram": "Gram-negative",
       "modality": "Killed intact bacterial immunostimulant (nonliving)",
-      "stage": "Decoy20 clinical development discontinued in 2026",
+      "stage": "Decoy20 Phase 1 investigated; formal trial closure not confirmed",
       "indications": [
         "Advanced solid tumors (investigational)",
         "Systemic innate immune priming (investigational)"
@@ -193,7 +193,7 @@
       "mechanism": "Killed, stabilized E. coli preparations were designed to engage multiple innate immune receptors, including TLR2, TLR4, TLR8, TLR9, NOD2 and STING, to induce immune activation; this does not establish clinical efficacy.",
       "cargo": "Native bacterial immunostimulatory components; not a living bacterial delivery chassis.",
       "delivery": "Intravenous investigational administration; not an approved therapy.",
-      "evidence": "Peer-reviewed preclinical/mechanistic work and Phase 1 investigation of Decoy20. Company disclosures in 2026 reported discontinuation of further Decoy20 clinical development.",
+      "evidence": "Peer-reviewed preclinical/mechanistic work and Phase 1 investigation of Decoy20. Company disclosures concerning enrollment or program activity should not be interpreted as official closure of the clinical trial. Confirm trial status separately in the official registry (NCT05651022).",
       "companies": "indaptus",
       "sources": [
         {
