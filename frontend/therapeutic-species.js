@@ -116,7 +116,7 @@
  }
  async function load(){
   if(loaded)return;
-  if(!loadPromise)loadPromise=fetch('/therapeutic_species.json').then(response=>{
+  if(!loadPromise)loadPromise=fetch('/therapeutic_species.json?v=20261203-decoy-status',{cache:'no-store'}).then(response=>{
    if(!response.ok)throw Error('Dataset unavailable (HTTP '+response.status+')');
    return response.json();
   }).then(data=>{
