@@ -212,10 +212,23 @@ async function initialize(){
  const holder=by('companyDossier');
  if(!holder)return;
  try{
-  const response=await fetch('company_dossiers.json',{cache:'no-store'});
+  const response=await fetch('company_dossiers.json?v=20261203-decoy-correction',{cache:'no-store'});
   if(!response.ok)throw Error('Source-linked company data unavailable');
   const data=await response.json();
   if(!Array.isArray(data.companies)||data.companies.length===0)throw Error('Company profiles are empty');
+  // Guard against an older cached dossier continuing to display a formal
+  // trial-closure claim that has not been established by registry evidence.
+  // This is specific to Decoy20 and does not rewrite other companies.
+  const indaptus=data.companies.find(p=>p.id==='indaptus');
+  for(const trial of indaptus?.programs||[]){
+   if(!/^Decoy20$/i.test(trial.name||''))continue;
+   if(/discontinued|closed|terminated/i.test(trial.status||'')||
+      /no active Decoy20 clinical program/i.test(trial.status_reason||'')){
+    trial.status='Formal trial closure not confirmed';
+    trial.status_reason='Company program disclosures do not independently confirm formal closure of NCT05651022. Verify registry status separately.';
+    trial.outcome='Company disclosures report changes in enrollment and development activity; formal trial closure requires separate confirmation in the official trial registry.';
+   }
+  }
   catalog=data;
   const menu=by('reviewPlatform');
   if(menu)menu.addEventListener('change',onCompanyChange);
